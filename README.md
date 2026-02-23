@@ -1,2 +1,3 @@
 # Minccraft-NES
-NOT MY GAME
+NOT MY GAME <br>
+Made by: Not1Soul <br>
